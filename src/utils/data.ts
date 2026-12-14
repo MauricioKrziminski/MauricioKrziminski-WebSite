@@ -69,10 +69,40 @@ const PROJECTS: {
     name: "Barba Log",
     url: "https://www.barbalog.com.br/",
     image: "/images/projects/barbalog.webp",
-    tech: ["Next.js", "TypeScript", "Tailwind"],
+    tech: ["SoftCode", "Next.js", "TypeScript", "Tailwind"],
     description: {
       pt: "Site institucional para uma consultoria em logística e supply chain, entregue pela SoftCode.",
       en: "Institutional site for a logistics and supply-chain consultancy, delivered by SoftCode.",
+    },
+  },
+  {
+    name: "Lyft Connect",
+    url: "https://lyftconnect.com.br/",
+    image: "/images/projects/lyftconnect.webp",
+    tech: ["SoftCode", "Next.js", "React", "Tailwind"],
+    description: {
+      pt: "Site para uma empresa de automação residencial, apresentando serviços de casa inteligente com visual moderno. Entregue pela SoftCode.",
+      en: "Site for a home-automation company, showcasing smart-home services with a modern look. Delivered by SoftCode.",
+    },
+  },
+  {
+    name: "Scai do Sul",
+    url: "https://www.scaisul.com.br/",
+    image: "/images/projects/scaisul.webp",
+    tech: ["SoftCode", "Next.js", "Tailwind"],
+    description: {
+      pt: "Site e catálogo técnico de uma metalúrgica gaúcha com 51 anos de mercado, que atende indústria e saneamento em todo o Brasil, com página por linha de produto e pedido de orçamento. Entregue pela SoftCode.",
+      en: "Site and technical catalog for a metalworking company with 51 years in business, serving industry and sanitation across Brazil, with a page per product line and quote requests. Delivered by SoftCode.",
+    },
+  },
+  {
+    name: "Corretor Bastos",
+    url: "https://corretorbastos.com.br/",
+    image: "/images/projects/corretorbastos.webp",
+    tech: ["SoftCode", "Next.js", "Tailwind"],
+    description: {
+      pt: "Site de um corretor de imóveis em Porto Alegre, com vitrine, busca e favoritos, e um painel administrativo completo: ele edita os textos do site e cria, edita, remove e destaca anúncios. Entregue pela SoftCode.",
+      en: "Site for a real estate broker in Porto Alegre, with a showcase, search and favorites, plus a full admin panel: he edits the site's copy and creates, edits, removes and features listings. Delivered by SoftCode.",
     },
   },
   {
@@ -83,16 +113,6 @@ const PROJECTS: {
     description: {
       pt: "Plataforma web para uma confeitaria artesanal, com catálogo de produtos interativo e design responsivo.",
       en: "Web platform for an artisanal bakery, with an interactive product catalog and a responsive design.",
-    },
-  },
-  {
-    name: "Lyft Connect",
-    url: "https://lyftconnect.com.br/",
-    image: "/images/projects/lyftconnect.webp",
-    tech: ["Next.js", "React", "Tailwind"],
-    description: {
-      pt: "Site para uma empresa de automação residencial, apresentando serviços de casa inteligente com visual moderno.",
-      en: "Site for a home-automation company, showcasing smart-home services with a modern look.",
     },
   },
 ]
@@ -179,8 +199,8 @@ const EXPERIENCES: {
       en: "Co-founder and Developer · since 2026",
     },
     description: {
-      pt: "Software house que fundei com um sócio, da definição de escopo com o cliente ao deploy e à manutenção. Entregas: Barba Log, Lyft Connect e Confeitaria da Ge.",
-      en: "A software house I co-founded with a partner, from scoping with the client to deploy and maintenance. Delivered: Barba Log, Lyft Connect and Confeitaria da Ge.",
+      pt: "Software house que fundei com um sócio, da definição de escopo com o cliente ao deploy e à manutenção. Entregas: Barba Log, Lyft Connect, Scai do Sul e Corretor Bastos.",
+      en: "A software house I co-founded with a partner, from scoping with the client to deploy and maintenance. Delivered: Barba Log, Lyft Connect, Scai do Sul and Corretor Bastos.",
     },
     link: "https://softcodedev.com.br/",
     logo: "/images/about/logos/softcode.webp",

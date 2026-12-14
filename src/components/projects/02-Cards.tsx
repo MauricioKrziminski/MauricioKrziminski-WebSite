@@ -54,7 +54,7 @@ export default function Cards({ companies }: Props) {
     300,
     vwToPx(20.83),
     vwToPx(15.63),
-    vwToPx(62.67)
+    vwToPx(80) // 104vw aberto (Card/index.tsx) menos 24vw fechado
   )
 
   const isSmooth = useIsSmooth()

@@ -164,21 +164,21 @@ const Wrapper = styled.div`
   ${media.fullWidth} {
     padding: 20px;
     width: 404px;
-    height: 267px;
+    min-height: 267px;
     right: 135px;
   }
 
   ${media.desktop} {
     padding: 1.39vw;
     width: 28.06vw;
-    height: 18.54vw;
+    min-height: 18.54vw;
     right: 9.38vw;
   }
 
   ${media.tablet} {
     padding: 1.95vw;
     width: 36.23vw;
-    height: 29.79vw;
+    min-height: 29.79vw;
     right: 1.37vw;
   }
 

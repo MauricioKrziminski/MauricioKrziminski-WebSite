@@ -80,14 +80,28 @@ Usar estes dados ao escrever/editar copy. Não inventar; se faltar algo, pergunt
    desenvolvedores** (não é "em dupla"). Tem a Lia, assistente de IA.
 2. **SoftCode** — `softcodedev.com.br` — software house que ele cofundou com
    um sócio (jul/2026). Na Sobre é um card de experiência (substituiu o antigo
-   "Freelancer"); Barba Log, Lyft Connect e Confeitaria da Ge são entregas dela.
+   "Freelancer"); Barba Log, Lyft Connect, Scai do Sul e Corretor Bastos são
+   entregas dela. **A Confeitaria da Ge NÃO foi pela SoftCode** (trabalho à
+   parte), mesmo que o currículo a liste lá.
 3. **Barba Log** — `barbalog.com.br` — site de consultoria em logística/supply
    chain, entregue pela SoftCode.
 4. **Portfólio Pessoal** — `mauriciokrziminski.com.br` — portfólio anterior, tema
    terminal, deploy Cloudflare.
-5. **Confeitaria da Ge** — `confeitaria-ge.vercel.app` — site de confeitaria artesanal (catálogo).
-6. **Lyft Connect** — `lyftconnect.com.br` — **empresa de automação residencial /
+5. **Lyft Connect** — `lyftconnect.com.br` — **empresa de automação residencial /
    casa inteligente** (não é "conecta pessoas e serviços"; erro corrigido).
+
+6. **Scai do Sul** — `scaisul.com.br` — **metalúrgica** (desde 1975; não é só
+   válvulas), site + catálogo técnico, pela SoftCode.
+7. **Corretor Bastos** — `corretorbastos.com.br` — corretor de imóveis em Porto
+   Alegre (vitrine com busca e favoritos) **+ painel admin completo** (textos do
+   site, criar/editar/remover/destacar anúncios), pela SoftCode.
+8. **Confeitaria da Ge** — `confeitaria-ge.vercel.app` — site de confeitaria
+   artesanal (catálogo). Trabalho independente, sem tag SoftCode.
+
+Ordem em `getProjects`: ProOps, SoftCode, depois clientes da SoftCode, e a
+Confeitaria por último. A home mostra só os **3 primeiros**. Projetos de cliente
+da SoftCode levam a tag `"SoftCode"` como primeira de `tech[]` e terminam a
+descrição com "Entregue pela SoftCode." / "Delivered by SoftCode.".
 
 Cada projeto tem: `image` (screenshot emoldurado em `public/images/projects/*.webp`),
 descrição PT/EN e `tech[]` (tags mostradas no card).
@@ -481,6 +495,13 @@ centralizado sobre a cor de fundo do próprio logo).
   `fetchPriority="low"` e a foto da Intro usa `loading="lazy"`. Ao adicionar
   `<img>` novo, decida conscientemente: acima da dobra e visível, deixa eager;
   qualquer outra coisa, `loading="lazy"` ou `fetchPriority="low"`.
+- **Descrição longa no card de /projects**: o painel de texto do card aberto
+  (`projects/Card/Content.tsx` → `Wrapper`) usa `min-height`, não `height`. Com
+  altura fixa o `TextWrapper` (que tem `overflow: hidden` para a animação de
+  entrada) era espremido e cortava qualquer texto acima de ~4 linhas, sem erro
+  nenhum. No mobile o card aberto tem 104vw (`Card/index.tsx`, `wrapperHeight`) e
+  isso está **acoplado** ao `cardHeightDiff` de `02-Cards.tsx` (aberto menos
+  fechado = 80vw): mexeu num, ajuste o outro. Hoje cabe ~5 linhas de descrição.
 - **Imagens não têm mais overlay de textura.** O `OverlayImage` já teve uma camada
   de meio-tom/granulado por cima de toda foto; foi removida porque criava moiré em
   cima de screenshots de interface. Se voltar, que volte como opt-in por prop.

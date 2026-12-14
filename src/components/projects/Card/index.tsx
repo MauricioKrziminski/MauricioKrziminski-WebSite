@@ -48,7 +48,7 @@ export default function Card({
     null
   )
 
-  const wrapperHeight = useMedia("500px", "34.72vw", "35.16vw", "86.67vw")
+  const wrapperHeight = useMedia("500px", "34.72vw", "35.16vw", "104vw")
   const logoStyles = useCallback(
     () =>
       getMedia(

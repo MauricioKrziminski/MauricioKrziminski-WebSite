@@ -387,7 +387,6 @@ node scripts/gen-og.mjs         # public/images/og-default.png
 node scripts/gen-textures.mjs   # tiles de fundo, meio-tom, granulado, ruído do header
 node scripts/gen-approach.mjs   # os 3 círculos do Venn + interseção + os 3 fundos
 node scripts/gen-gallery.mjs    # src/images/about/gallery/gallery-{1,2,3}.webp
-node scripts/gen-logo-placeholders.mjs  # logos PROVISÓRIOS de DB Server e SoftCode (trocar pelos oficiais)
 ```
 
 ### Venn (`scripts/gen-approach.mjs`) — tem contrato com as animações
@@ -421,7 +420,8 @@ espera (65×59). Não edite o path na mão.
 ### Fotos reais
 `src/images/homepage/intro/mauricio.webp`, `src/images/about/Hero-about-main.webp`
 (braços cruzados), `src/images/about/caricatura.png`, os screenshots dos projetos
-em `public/images/projects/` e os logos de experiência em `public/images/team/logos/`.
+em `public/images/projects/` e os logos de experiência em `public/images/about/logos/` (920x560, logo
+centralizado sobre a cor de fundo do próprio logo).
 
 ## Gotchas (economize tempo — já morderam antes)
 

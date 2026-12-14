@@ -51,8 +51,8 @@ const PROJECTS: {
     image: "/images/projects/proops.webp",
     tech: ["Next.js", "TypeScript", "Firebase", "Cloud Run"],
     description: {
-      pt: "SaaS multi-tenant de gestão comercial e operacional, construído em dupla: propostas com PDF, CRM em kanban, financeiro e pagamentos integrados.",
-      en: "Multi-tenant SaaS for sales and operations management, built with a partner: PDF proposals, kanban CRM, finance and integrated payments.",
+      pt: "ERP SaaS multi-tenant para empresas de serviço, em produção com clientes pagantes: propostas em PDF, CRM em kanban, fluxo de caixa, pagamentos integrados e a Lia, assistente de IA.",
+      en: "Multi-tenant SaaS ERP for service businesses, in production with paying customers: PDF proposals, kanban CRM, cash flow, integrated payments and Lia, an AI assistant.",
     },
   },
   {
@@ -61,12 +61,12 @@ const PROJECTS: {
     image: "/images/projects/softcode.webp",
     tech: ["Next.js", "TypeScript", "Tailwind"],
     description: {
-      pt: "Site da minha software house, que entrega projetos web sob demanda. Design moderno, animações e foco em performance.",
-      en: "Site for my software house, which delivers web projects on demand. Modern, animated design focused on performance.",
+      pt: "Site da software house que fundei com um sócio, que entrega projetos web sob demanda. Design moderno, animações e foco em performance.",
+      en: "Site for the software house I co-founded with a partner, which delivers web projects on demand. Modern, animated design focused on performance.",
     },
   },
   {
-    name: "Barbalog",
+    name: "Barba Log",
     url: "https://www.barbalog.com.br/",
     image: "/images/projects/barbalog.webp",
     tech: ["Next.js", "TypeScript", "Tailwind"],
@@ -76,7 +76,7 @@ const PROJECTS: {
     },
   },
   {
-    name: "Confeitaria GE",
+    name: "Confeitaria da Ge",
     url: "https://confeitaria-ge.vercel.app/",
     image: "/images/projects/confeitaria-ge.webp",
     tech: ["Next.js", "Tailwind", "Vercel"],
@@ -86,7 +86,7 @@ const PROJECTS: {
     },
   },
   {
-    name: "LyftConnect",
+    name: "Lyft Connect",
     url: "https://lyftconnect.com.br/",
     image: "/images/projects/lyftconnect.webp",
     tech: ["Next.js", "React", "Tailwind"],
@@ -131,14 +131,28 @@ const EXPERIENCES: {
   logoCover: boolean
 }[] = [
   {
-    name: "ProOps",
+    name: "DB Server",
     title: {
-      pt: "Sócio e Desenvolvedor Full-stack · desde 2025",
-      en: "Partner and Full-stack Developer · since 2025",
+      pt: "Desenvolvedor · desde 2026",
+      en: "Developer · since 2026",
     },
     description: {
-      pt: "Produto próprio, tocado em sociedade com outro desenvolvedor: arquitetura, front-end, back-end, infraestrutura e CI/CD. Next.js, TypeScript, Firebase, Cloud Run e integrações de pagamento.",
-      en: "A product of our own, run in partnership with another developer: architecture, front-end, back-end, infrastructure and CI/CD. Next.js, TypeScript, Firebase, Cloud Run and payment integrations.",
+      pt: "Alocado no Banrisul, no time de Cartões de Crédito do aplicativo usado por mais de 500 mil pessoas por mês: nova Área de Faturas e jornada de Limites PJ. C#, .NET, JavaScript, jQuery, IBM Db2 e Oracle.",
+      en: "Placed at Banrisul, on the Credit Cards team of an app used by over 500,000 people a month: the new Invoices area and the business-card Limits journey. C#, .NET, JavaScript, jQuery, IBM Db2 and Oracle.",
+    },
+    link: "https://www.linkedin.com/in/mauriciokrziminski/",
+    logo: "/images/about/logos/dbserver.webp",
+    logoCover: false,
+  },
+  {
+    name: "ProOps",
+    title: {
+      pt: "Cofundador e Desenvolvedor · desde 2025",
+      en: "Co-founder and Developer · since 2025",
+    },
+    description: {
+      pt: "ERP SaaS em produção com clientes pagantes, tocado por três sócios e dois desenvolvedores. Arquitetura multi-tenant com LGPD, integrações com Stripe, Asaas, Google Calendar e WhatsApp, e a Lia, assistente de IA.",
+      en: "A SaaS ERP in production with paying customers, run by three partners and two developers. Multi-tenant, LGPD-compliant architecture, Stripe, Asaas, Google Calendar and WhatsApp integrations, and Lia, an AI assistant.",
     },
     link: "https://proops.com.br/",
     logo: "/images/about/logos/proops.webp",
@@ -147,30 +161,30 @@ const EXPERIENCES: {
   {
     name: "Banrisul",
     title: {
-      pt: "Desenvolvedor de Sistemas · desde 2024",
-      en: "Systems Developer · since 2024",
+      pt: "Desenvolvedor de Sistemas (Estágio) · 2024 a 2026",
+      en: "Systems Developer (Intern) · 2024 to 2026",
     },
     description: {
-      pt: "Modernização e reestruturação do aplicativo bancário: novas funcionalidades, melhoria de fluxos e otimização de processos. C#, .NET, JavaScript, jQuery, IBM Db2 e Oracle.",
-      en: "Modernizing and restructuring the banking app: new features, improved flows and process optimization. C#, .NET, JavaScript, jQuery, IBM Db2 and Oracle.",
+      pt: "Modernização do aplicativo usado por mais de 500 mil pessoas por mês: Banrisaque, localização dos Banripontos, Novo Extrato, Contracheque e Menu de Comprovantes. C#, .NET, JavaScript, jQuery, IBM Db2 e Oracle.",
+      en: "Modernizing an app used by over 500,000 people a month: Banrisaque, Banriponto locator, new Statement, Payslip and Receipts menu. C#, .NET, JavaScript, jQuery, IBM Db2 and Oracle.",
     },
     link: "https://www.linkedin.com/in/mauriciokrziminski/",
     logo: "/images/about/logos/banrisul.webp",
     logoCover: false,
   },
   {
-    name: "Freelancer",
+    name: "SoftCode",
     title: {
-      pt: "Desenvolvedor Full-stack",
-      en: "Full-stack Developer",
+      pt: "Cofundador e Desenvolvedor · desde 2026",
+      en: "Co-founder and Developer · since 2026",
     },
     description: {
-      pt: "Projetos web sob demanda (Confeitaria GE, LyftConnect), da arquitetura à interface. Next.js, React, Tailwind e deploy em Vercel/Cloudflare.",
-      en: "On-demand web projects (Confeitaria GE, LyftConnect), from architecture to interface. Next.js, React, Tailwind and Vercel/Cloudflare deploys.",
+      pt: "Software house que fundei com um sócio, da definição de escopo com o cliente ao deploy e à manutenção. Entregas: Barba Log, Lyft Connect e Confeitaria da Ge.",
+      en: "A software house I co-founded with a partner, from scoping with the client to deploy and maintenance. Delivered: Barba Log, Lyft Connect and Confeitaria da Ge.",
     },
-    link: "https://github.com/MauricioKrziminski",
-    logo: "/images/about/logos/freelancer.webp",
-    logoCover: true,
+    link: "https://softcodedev.com.br/",
+    logo: "/images/about/logos/softcode.webp",
+    logoCover: false,
   },
   {
     name: "Hackatona Tecnopuc",
@@ -179,15 +193,15 @@ const EXPERIENCES: {
       en: "3rd Place · 2025",
     },
     description: {
-      pt: "Equipe Thinking Heads: app mobile em Swift e back-end em Go para resolver um desafio real, com foco em performance e UX.",
-      en: "Team Thinking Heads: a Swift mobile app and a Go back-end solving a real-world challenge, focused on performance and UX.",
+      pt: "8ª Hackatona de Engenharia de Software da Escola Politécnica da PUCRS, equipe Thinking Heads: app mobile em Swift e back-end em Go para um desafio real.",
+      en: "8th Software Engineering Hackathon at PUCRS's School of Technology, team Thinking Heads: a Swift mobile app and a Go back-end for a real-world challenge.",
     },
     link: "https://github.com/MauricioKrziminski",
     logo: "/images/about/logos/hackatona.webp",
     logoCover: false,
   },
   {
-    name: "PUC-RS",
+    name: "PUCRS",
     title: {
       pt: "Eng. de Software · 2022 a 2026",
       en: "Software Engineering · 2022 to 2026",
@@ -228,18 +242,18 @@ const STATS: { id: string; stat: L; description: L }[] = [
   },
   {
     id: "2",
-    stat: { pt: "2024", en: "2024" },
+    stat: { pt: "500 mil+", en: "500k+" },
     description: {
-      pt: "Desenvolvedor de Sistemas no Banrisul",
-      en: "Systems Developer at Banrisul",
+      pt: "pessoas por mês usam o app do Banrisul em que trabalho",
+      en: "people a month use the Banrisul app I work on",
     },
   },
   {
     id: "3",
     stat: { pt: "1", en: "1" },
     description: {
-      pt: "SaaS próprio em produção",
-      en: "SaaS product of my own in production",
+      pt: "SaaS próprio em produção, com clientes pagantes",
+      en: "SaaS of my own in production, with paying customers",
     },
   },
 ]

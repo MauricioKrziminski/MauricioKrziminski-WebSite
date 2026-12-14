@@ -35,14 +35,22 @@ card sem alteração.
 Usar estes dados ao escrever/editar copy. Não inventar; se faltar algo, perguntar.
 
 - **Papel**: **Desenvolvedor de Software Full-stack**, **formado** (não é mais
-  estudante) em Engenharia de Software na **PUC-RS** (2022–2026). Atua também
-  como **Desenvolvedor de Sistemas no Banrisul** desde 2024 (veja a regra de
-  apresentação em "Regras de cópia/voz" abaixo).
-- **Banrisul**: modernização do app bancário. Stack: C#, .NET, JavaScript,
-  jQuery, IBM Db2, Oracle.
+  estudante) em Engenharia de Software na **PUCRS** (ago/2022 a ago/2026).
+  Emprego atual: **Desenvolvedor na DB Server** desde out/2026, **alocado no
+  Banrisul**, time de Cartões de Crédito (veja a regra de apresentação em
+  "Regras de cópia/voz" abaixo). A fonte de verdade da trajetória é o
+  currículo dele (PDF); o LinkedIn exige login e não dá para ler por automação.
+- **DB Server** (out/2026 até hoje): app do Banrisul (500 mil+ usuários/mês),
+  nova Área de Faturas e jornada de Limites PJ no Espaço Cartão.
+- **Banrisul** (set/2024 a set/2026, **estágio**, na UDS): modernização do app
+  (Banrisaque, Banripontos, Novo Extrato, Contracheque, Menu de Comprovantes).
+  Stack dos dois: C#, .NET, JavaScript, jQuery, IBM Db2, Oracle.
 - **Hackatona Tecnopuc**: 3º lugar (2025), equipe Thinking Heads — app mobile
   Swift + back-end Go.
-- **Stack pessoal**: TypeScript, React, Next.js, Nest, Spring, SQL, Docker,
+- **Stack** (como no currículo): principais TypeScript, JavaScript, C#/.NET,
+  React, Next.js, React Native, Node.js, SQL (PostgreSQL, MySQL, Oracle, Db2);
+  Nest, Spring, Java, Python, PHP e Arquitetura Hexagonal são só
+  "familiaridade", não apresentar como stack principal. Docker,
   Clean/Hexagonal Architecture.
 - **Localização**: Porto Alegre, RS — Brasil.
 - **Contatos** (`src/utils/links.ts`): email `krziminski.mauricio@gmail.com`
@@ -58,23 +66,27 @@ Usar estes dados ao escrever/editar copy. Não inventar; se faltar algo, pergunt
 2. **Apresentação vs. trajetória.** Para **se apresentar** (hero, seção Intro da
    home, `quotes.sub`, `aboutPage.description`, metadados), apresentar como
    **"Desenvolvedor de Software Full-stack"** e **NÃO citar o emprego atual**
-   (Banrisul). O Banrisul só aparece em **contexto de trajetória/histórico**:
+   (DB Server / Banrisul). Eles só aparecem em **contexto de trajetória/histórico**:
    os cards de experiência da Sobre (`getExperiences`) e o stat de milestone
    (`getStats`), onde é legítimo.
-3. **Formado, não estudante.** Ele concluiu Engenharia de Software na PUC-RS.
-   Nunca escrever "estudante"; usar "formado em Engenharia de Software na PUC-RS".
-4. **É "no Banrisul"**, nunca "na Banrisul" (Banrisul é masculino). E "na PUC-RS"
+3. **Formado, não estudante.** Ele concluiu Engenharia de Software na PUCRS.
+   Nunca escrever "estudante"; usar "formado em Engenharia de Software na PUCRS".
+4. **É "no Banrisul"**, nunca "na Banrisul" (Banrisul é masculino). E "na PUCRS"
    (universidade é feminino) está correto.
 
 ### Projetos (em `src/utils/data.ts` → `getProjects`)
-1. **ProOps** — SaaS multi-tenant de gestão comercial e operacional.
-2. **SoftCode** — `softcodedev.com.br` — software house do Mauricio (Next.js/TS/Tailwind).
-3. **Barbalog** — `barbalog.com.br` — site de consultoria em logística/supply
+1. **ProOps** — ERP SaaS multi-tenant para empresas de serviço, com clientes
+   pagantes. Cofundador (nov/2025); equipe de **três sócios e dois
+   desenvolvedores** (não é "em dupla"). Tem a Lia, assistente de IA.
+2. **SoftCode** — `softcodedev.com.br` — software house que ele cofundou com
+   um sócio (jul/2026). Na Sobre é um card de experiência (substituiu o antigo
+   "Freelancer"); Barba Log, Lyft Connect e Confeitaria da Ge são entregas dela.
+3. **Barba Log** — `barbalog.com.br` — site de consultoria em logística/supply
    chain, entregue pela SoftCode.
 4. **Portfólio Pessoal** — `mauriciokrziminski.com.br` — portfólio anterior, tema
    terminal, deploy Cloudflare.
-5. **Confeitaria GE** — `confeitaria-ge.vercel.app` — site de confeitaria artesanal (catálogo).
-6. **LyftConnect** — `lyftconnect.com.br` — **empresa de automação residencial /
+5. **Confeitaria da Ge** — `confeitaria-ge.vercel.app` — site de confeitaria artesanal (catálogo).
+6. **Lyft Connect** — `lyftconnect.com.br` — **empresa de automação residencial /
    casa inteligente** (não é "conecta pessoas e serviços"; erro corrigido).
 
 Cada projeto tem: `image` (screenshot emoldurado em `public/images/projects/*.webp`),
@@ -375,6 +387,7 @@ node scripts/gen-og.mjs         # public/images/og-default.png
 node scripts/gen-textures.mjs   # tiles de fundo, meio-tom, granulado, ruído do header
 node scripts/gen-approach.mjs   # os 3 círculos do Venn + interseção + os 3 fundos
 node scripts/gen-gallery.mjs    # src/images/about/gallery/gallery-{1,2,3}.webp
+node scripts/gen-logo-placeholders.mjs  # logos PROVISÓRIOS de DB Server e SoftCode (trocar pelos oficiais)
 ```
 
 ### Venn (`scripts/gen-approach.mjs`) — tem contrato com as animações

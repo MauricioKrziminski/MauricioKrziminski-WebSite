@@ -49,7 +49,7 @@ const en = {
   },
   intro: {
     greeting: "Hi, I'm Mauricio",
-    role: "Full-stack Software Developer · Software Engineering graduate, PUC-RS",
+    role: "Full-stack Software Developer · Software Engineering graduate, PUCRS",
     body: "I turn ideas into complete products, from a solid back-end to a polished interface. To join your team, or to build something from scratch, let's talk.",
     aboutCta: "About me",
     cvCta: "Download CV",
@@ -87,7 +87,7 @@ const en = {
   skills: {
     heading: "How I Work",
     description:
-      "TypeScript and React on the interface, .NET, Nest and Spring on the back-end, SQL for data, Docker and CI/CD to get it to production.",
+      "TypeScript, React and Next.js on the interface, C#/.NET and Node.js on the back-end, PostgreSQL, Oracle and Db2 for data, Docker to get it to production.",
     cta: "Get in touch",
     backend: "Back-end Architecture",
     backendShort: "Back-end",
@@ -102,20 +102,20 @@ const en = {
     titleA: "Turning ideas into robust, scalable software.",
     titleHyphen: "",
     titleB: "",
-    sub: "Full-stack Software Developer and Software Engineering graduate from PUC-RS, focused on clean architecture and building things that last.",
+    sub: "Full-stack Software Developer and Software Engineering graduate from PUCRS, focused on clean architecture and building things that last.",
     cta: "About me",
   },
   projectsPage: {
     title: "Projects",
     description:
-      "I designed, built and shipped every one of these. Some on my own, some with a partner.",
+      "I designed, built and shipped every one of these. Some on my own, some with a team.",
     imageAlt: "the ProOps app on a phone screen",
     cta: "View projects",
   },
   aboutPage: {
     title: "About",
     description:
-      "I'm a full-stack software developer and Software Engineering graduate from PUC-RS. I like pairing solid fundamentals with clean, scalable code, and understanding the problem well before writing the first line.",
+      "I'm a full-stack software developer and Software Engineering graduate from PUCRS. I like pairing solid fundamentals with clean, scalable code, and understanding the problem well before writing the first line.",
     cta: "Get in touch",
     heroCta: "My journey",
     experienceTitle: "My journey",
@@ -200,7 +200,7 @@ const pt: Strings = {
   },
   intro: {
     greeting: "Oi, eu sou o Mauricio",
-    role: "Desenvolvedor de Software Full-stack · Formado em Engenharia de Software na PUC-RS",
+    role: "Desenvolvedor de Software Full-stack · Formado em Engenharia de Software na PUCRS",
     body: "Transformo ideias em produtos completos, do back-end sólido à interface bem-acabada. Para somar no seu time, ou para construir algo do zero, vamos conversar.",
     aboutCta: "Sobre mim",
     cvCta: "Baixar CV",
@@ -238,7 +238,7 @@ const pt: Strings = {
   skills: {
     heading: "Como eu trabalho",
     description:
-      "TypeScript e React na interface, .NET, Nest e Spring no back-end, SQL nos dados, Docker e CI/CD para chegar em produção.",
+      "TypeScript, React e Next.js na interface, C#/.NET e Node.js no back-end, PostgreSQL, Oracle e Db2 nos dados, Docker para chegar em produção.",
     cta: "Entrar em contato",
     backend: "Arquitetura Back-end",
     backendShort: "Back-end",
@@ -251,20 +251,20 @@ const pt: Strings = {
     titleA: "Transformando ideias em software robusto e escalável.",
     titleHyphen: "",
     titleB: "",
-    sub: "Desenvolvedor de Software Full-stack e formado em Engenharia de Software na PUC-RS, com foco em arquitetura limpa e em construir coisas que duram.",
+    sub: "Desenvolvedor de Software Full-stack e formado em Engenharia de Software na PUCRS, com foco em arquitetura limpa e em construir coisas que duram.",
     cta: "Sobre mim",
   },
   projectsPage: {
     title: "Projetos",
     description:
-      "Cada um destes eu projetei, construí e coloquei no ar. Alguns sozinho, outros em dupla.",
+      "Cada um destes eu projetei, construí e coloquei no ar. Alguns sozinho, outros em equipe.",
     imageAlt: "o app ProOps na tela de um celular",
     cta: "Ver projetos",
   },
   aboutPage: {
     title: "Sobre",
     description:
-      "Sou desenvolvedor de software full-stack, formado em Engenharia de Software na PUC-RS. Gosto de unir fundamentos sólidos a código limpo e escalável, e de entender bem o problema antes de escrever a primeira linha.",
+      "Sou desenvolvedor de software full-stack, formado em Engenharia de Software na PUCRS. Gosto de unir fundamentos sólidos a código limpo e escalável, e de entender bem o problema antes de escrever a primeira linha.",
     cta: "Entrar em contato",
     heroCta: "Minha trajetória",
     experienceTitle: "Minha trajetória",

@@ -7,7 +7,7 @@ import About from "components/about/About"
 export const metadata: Metadata = {
   title: "Sobre",
   description:
-    "Desenvolvedor de Software Full-stack, formado em Engenharia de Software na PUC-RS. Minha trajetória, experiências e o que construo.",
+    "Desenvolvedor de Software Full-stack, formado em Engenharia de Software na PUCRS. Minha trajetória, experiências e o que construo.",
   alternates: {
     canonical: "/about",
   },
